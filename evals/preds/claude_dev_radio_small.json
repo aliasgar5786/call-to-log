@@ -1,0 +1,2879 @@
+{
+ "D001": {
+  "event_type": "collision",
+  "route": "117",
+  "vehicle": "2246",
+  "location": "Elm Street and Kendall Road",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D002": {
+  "event_type": "passenger_injury",
+  "route": "86",
+  "vehicle": "2027",
+  "location": "Prescott Avenue and Union Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D003": {
+  "event_type": "collision",
+  "route": null,
+  "vehicle": "2310",
+  "location": "Water Street and Brighton Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D004": {
+  "event_type": "collision",
+  "route": "45",
+  "vehicle": "1745",
+  "location": "Kendall Road",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "ems",
+   "route"
+  ]
+ },
+ "D005": {
+  "event_type": "collision",
+  "route": "28",
+  "vehicle": "1529",
+  "location": "Linden Avenue",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D006": {
+  "event_type": "mechanical_failure",
+  "route": "66",
+  "vehicle": "1131",
+  "location": "Granite Avenue and Park Drive",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D007": {
+  "event_type": "operator_request",
+  "route": "22",
+  "vehicle": "1958",
+  "location": null,
+  "injuries": "unknown",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "event_type",
+   "route",
+   "injuries"
+  ]
+ },
+ "D008": {
+  "event_type": "medical_emergency",
+  "route": "86",
+  "vehicle": "2332",
+  "location": "Mill Street and Harbor Street",
+  "injuries": "unknown",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "ems"
+  ]
+ },
+ "D009": {
+  "event_type": "passenger_injury",
+  "route": "71",
+  "vehicle": "1861",
+  "location": "Elm Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D010": {
+  "event_type": "collision",
+  "route": "28",
+  "vehicle": "1424",
+  "location": "Water Street",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "route",
+   "event_type"
+  ]
+ },
+ "D011": {
+  "event_type": "passenger_injury",
+  "route": "45",
+  "vehicle": "1961",
+  "location": "Bay Road and Oak Square",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D012": {
+  "event_type": "medical_emergency",
+  "route": "4",
+  "vehicle": "1241",
+  "location": "Brighton Avenue",
+  "injuries": "unknown",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D013": {
+  "event_type": "medical_emergency",
+  "route": "66",
+  "vehicle": "2168",
+  "location": "Oak Square and Union Street",
+  "injuries": "unknown",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D014": {
+  "event_type": "blockage_or_detour",
+  "route": "12",
+  "vehicle": "1737",
+  "location": "Copley Road and Fairmount Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 50,
+  "uncertain": [
+   "delay_min"
+  ]
+ },
+ "D015": {
+  "event_type": "mechanical_failure",
+  "route": "104",
+  "vehicle": null,
+  "location": "Bay Road and Union Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 40,
+  "uncertain": []
+ },
+ "D016": {
+  "event_type": "blockage_or_detour",
+  "route": "86",
+  "vehicle": "2289",
+  "location": "Elm Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 5,
+  "uncertain": []
+ },
+ "D017": {
+  "event_type": "mechanical_failure",
+  "route": "SL3",
+  "vehicle": "1623",
+  "location": "Harbor Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 15,
+  "uncertain": []
+ },
+ "D018": {
+  "event_type": "mechanical_failure",
+  "route": "28",
+  "vehicle": "2398",
+  "location": "Granite Avenue and Park Drive",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "route",
+   "delay_min"
+  ]
+ },
+ "D019": {
+  "event_type": "disturbance_or_assault",
+  "route": "12",
+  "vehicle": "1666",
+  "location": "Prescott Avenue",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D020": {
+  "event_type": "blockage_or_detour",
+  "route": null,
+  "vehicle": null,
+  "location": "Linden Avenue and Oak Square",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": []
+ },
+ "D021": {
+  "event_type": "passenger_injury",
+  "route": "31",
+  "vehicle": "1388",
+  "location": "Linden Avenue and Copley Road",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D022": {
+  "event_type": "disturbance_or_assault",
+  "route": "CT2",
+  "vehicle": "1174",
+  "location": "Prescott Avenue",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "police"
+  ]
+ },
+ "D023": {
+  "event_type": "operator_request",
+  "route": "117",
+  "vehicle": "1503",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D024": {
+  "event_type": "medical_emergency",
+  "route": "50",
+  "vehicle": "2199",
+  "location": "Copley Road and Oak Square",
+  "injuries": "unknown",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D025": {
+  "event_type": "mechanical_failure",
+  "route": "28",
+  "vehicle": "1231",
+  "location": "Granite Avenue and Park Drive",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D026": {
+  "event_type": "disturbance_or_assault",
+  "route": "31",
+  "vehicle": "1999",
+  "location": "Union Street and Granite Avenue",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D027": {
+  "event_type": "collision",
+  "route": "CT2",
+  "vehicle": "2173",
+  "location": "Brighton Avenue",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D028": {
+  "event_type": "medical_emergency",
+  "route": "SL3",
+  "vehicle": null,
+  "location": "Prescott Avenue",
+  "injuries": "unknown",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "vehicle"
+  ]
+ },
+ "D029": {
+  "event_type": "blockage_or_detour",
+  "route": "X9",
+  "vehicle": "1749",
+  "location": "Mill Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 5,
+  "uncertain": []
+ },
+ "D030": {
+  "event_type": "passenger_injury",
+  "route": "66",
+  "vehicle": "1827",
+  "location": "Kendall Road",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries",
+   "location"
+  ]
+ },
+ "D031": {
+  "event_type": "passenger_injury",
+  "route": "CT2",
+  "vehicle": "1518",
+  "location": "Water Street and Brighton Avenue",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D032": {
+  "event_type": "blockage_or_detour",
+  "route": "28",
+  "vehicle": "1546",
+  "location": "Water Street and Elm Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 20,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D033": {
+  "event_type": "collision",
+  "route": "CT2",
+  "vehicle": "1358",
+  "location": "Water Street and Bay Road",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D034": {
+  "event_type": "passenger_injury",
+  "route": "12",
+  "vehicle": "2087",
+  "location": "Harbor Street",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "location",
+   "injuries"
+  ]
+ },
+ "D035": {
+  "event_type": "mechanical_failure",
+  "route": "15",
+  "vehicle": null,
+  "location": "Linden Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 30,
+  "uncertain": [
+   "vehicle"
+  ]
+ },
+ "D036": {
+  "event_type": "blockage_or_detour",
+  "route": "28",
+  "vehicle": "1471",
+  "location": "Granite Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D037": {
+  "event_type": "fire_or_smoke",
+  "route": "86",
+  "vehicle": "2266",
+  "location": "Water Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D038": {
+  "event_type": "collision",
+  "route": "CT2",
+  "vehicle": "1857",
+  "location": "Granite Avenue and Park Drive",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D039": {
+  "event_type": "mechanical_failure",
+  "route": "45",
+  "vehicle": "1712",
+  "location": "Copley Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D040": {
+  "event_type": "blockage_or_detour",
+  "route": "15",
+  "vehicle": "2360",
+  "location": "Mill Street and Meridian Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 5,
+  "uncertain": []
+ },
+ "D041": {
+  "event_type": "mechanical_failure",
+  "route": "CT2",
+  "vehicle": "2206",
+  "location": "Granite Avenue and Brighton Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D042": {
+  "event_type": "mechanical_failure",
+  "route": "23",
+  "vehicle": "2114",
+  "location": "Linden Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D043": {
+  "event_type": "collision",
+  "route": "4",
+  "vehicle": "1128",
+  "location": "Kendall Road and Union Street",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D044": {
+  "event_type": "passenger_injury",
+  "route": "104",
+  "vehicle": "2078",
+  "location": "Brighton Avenue and Park Drive",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "location",
+   "injuries"
+  ]
+ },
+ "D045": {
+  "event_type": "blockage_or_detour",
+  "route": "28",
+  "vehicle": "1206",
+  "location": "Meridian Street and Brighton Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D046": {
+  "event_type": "blockage_or_detour",
+  "route": "71",
+  "vehicle": "2187",
+  "location": "Oak Square and Bay Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 50,
+  "uncertain": []
+ },
+ "D047": {
+  "event_type": "medical_emergency",
+  "route": "45",
+  "vehicle": null,
+  "location": "Water Street and Mill Street",
+  "injuries": "unknown",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "route",
+   "location"
+  ]
+ },
+ "D048": {
+  "event_type": "medical_emergency",
+  "route": "12",
+  "vehicle": "1429",
+  "location": "Kendall Road",
+  "injuries": "unknown",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "event_type",
+   "injuries",
+   "ems"
+  ]
+ },
+ "D049": {
+  "event_type": "disturbance_or_assault",
+  "route": "15",
+  "vehicle": "2016",
+  "location": "Water Street",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D050": {
+  "event_type": "mechanical_failure",
+  "route": "104",
+  "vehicle": "1856",
+  "location": "Mill Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": []
+ },
+ "D051": {
+  "event_type": "operator_request",
+  "route": "SL3",
+  "vehicle": "7771",
+  "location": null,
+  "injuries": "unknown",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D052": {
+  "event_type": "operator_request",
+  "route": "50",
+  "vehicle": "2038",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D053": {
+  "event_type": "collision",
+  "route": "28",
+  "vehicle": "2254",
+  "location": "Meridian Street",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D054": {
+  "event_type": "collision",
+  "route": "X9",
+  "vehicle": "1280",
+  "location": "Prescott Avenue",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D055": {
+  "event_type": "blockage_or_detour",
+  "route": null,
+  "vehicle": "1273",
+  "location": "Harbor Street and Copley Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D056": {
+  "event_type": "fire_or_smoke",
+  "route": "66",
+  "vehicle": "1781",
+  "location": "Oak Square",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D057": {
+  "event_type": "no_event",
+  "route": "CT2",
+  "vehicle": "1149",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D058": {
+  "event_type": "mechanical_failure",
+  "route": "86",
+  "vehicle": "1443",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D059": {
+  "event_type": "passenger_injury",
+  "route": "7",
+  "vehicle": "3039",
+  "location": "Harbor Street",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D060": {
+  "event_type": "mechanical_failure",
+  "route": "X9",
+  "vehicle": "1558",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D061": {
+  "event_type": "operator_request",
+  "route": "66",
+  "vehicle": "2220",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D062": {
+  "event_type": "blockage_or_detour",
+  "route": "7",
+  "vehicle": "1586",
+  "location": "Harbor Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 20,
+  "uncertain": []
+ },
+ "D063": {
+  "event_type": "collision",
+  "route": "X9",
+  "vehicle": "1368",
+  "location": "Brighton Avenue and Bay Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D064": {
+  "event_type": "passenger_injury",
+  "route": "117",
+  "vehicle": "1269",
+  "location": "Union Street and Harbor Street",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D065": {
+  "event_type": "blockage_or_detour",
+  "route": "66",
+  "vehicle": "1736",
+  "location": "Park Drive",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 20,
+  "uncertain": []
+ },
+ "D066": {
+  "event_type": "fire_or_smoke",
+  "route": "117",
+  "vehicle": "1125",
+  "location": "Park Drive",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D067": {
+  "event_type": "passenger_injury",
+  "route": "50",
+  "vehicle": "2385",
+  "location": "Park Drive",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D068": {
+  "event_type": "blockage_or_detour",
+  "route": "SL3",
+  "vehicle": "1779",
+  "location": "Elm Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": []
+ },
+ "D069": {
+  "event_type": "fire_or_smoke",
+  "route": "12",
+  "vehicle": "1305",
+  "location": "Kendall Road and Harbor Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D070": {
+  "event_type": "blockage_or_detour",
+  "route": "28",
+  "vehicle": "1403",
+  "location": "Park Drive",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": []
+ },
+ "D071": {
+  "event_type": "passenger_injury",
+  "route": "45",
+  "vehicle": "1777",
+  "location": "Water Street",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D072": {
+  "event_type": "no_event",
+  "route": "45",
+  "vehicle": "2203",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D073": {
+  "event_type": "blockage_or_detour",
+  "route": "4",
+  "vehicle": "2384",
+  "location": "Water Street and Park Drive",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 5,
+  "uncertain": []
+ },
+ "D074": {
+  "event_type": "operator_request",
+  "route": "15",
+  "vehicle": "2026",
+  "location": null,
+  "injuries": "unknown",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D075": {
+  "event_type": "collision",
+  "route": null,
+  "vehicle": null,
+  "location": "Meridian Street",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D076": {
+  "event_type": "mechanical_failure",
+  "route": null,
+  "vehicle": "1424",
+  "location": "Water Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D077": {
+  "event_type": "disturbance_or_assault",
+  "route": null,
+  "vehicle": "1177",
+  "location": "Oak Square",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D078": {
+  "event_type": "disturbance_or_assault",
+  "route": "117",
+  "vehicle": "1937",
+  "location": "Granite Avenue and Linden Avenue",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "location",
+   "ems"
+  ]
+ },
+ "D079": {
+  "event_type": "collision",
+  "route": "86",
+  "vehicle": "2323",
+  "location": "Copley Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D080": {
+  "event_type": "no_event",
+  "route": "X9",
+  "vehicle": "1589",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D081": {
+  "event_type": "fire_or_smoke",
+  "route": "104",
+  "vehicle": "2254",
+  "location": "Prescott Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D082": {
+  "event_type": "operator_request",
+  "route": null,
+  "vehicle": "1599",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D083": {
+  "event_type": "passenger_injury",
+  "route": "4",
+  "vehicle": "2031",
+  "location": "Copley Road",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D084": {
+  "event_type": "passenger_injury",
+  "route": "SL3",
+  "vehicle": "1132",
+  "location": "Prescott Avenue and Copley Road",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D085": {
+  "event_type": "operator_request",
+  "route": "45",
+  "vehicle": "1960",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D086": {
+  "event_type": "no_event",
+  "route": "31",
+  "vehicle": "2126",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D087": {
+  "event_type": "mechanical_failure",
+  "route": "12",
+  "vehicle": "2047",
+  "location": "Fairmount Road and Kendall Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 30,
+  "uncertain": []
+ },
+ "D088": {
+  "event_type": "operator_request",
+  "route": "23",
+  "vehicle": "1671",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D089": {
+  "event_type": "operator_request",
+  "route": "CT2",
+  "vehicle": "1836",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": []
+ },
+ "D090": {
+  "event_type": "mechanical_failure",
+  "route": "104",
+  "vehicle": "1581",
+  "location": "Elm Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 15,
+  "uncertain": []
+ },
+ "D091": {
+  "event_type": "blockage_or_detour",
+  "route": "117",
+  "vehicle": "1468",
+  "location": "Copley Road and Fairmount Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 5,
+  "uncertain": []
+ },
+ "D092": {
+  "event_type": "collision",
+  "route": null,
+  "vehicle": "1210",
+  "location": "Union Street and Water Street",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D093": {
+  "event_type": "mechanical_failure",
+  "route": "117",
+  "vehicle": "1225",
+  "location": "Copley Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 25,
+  "uncertain": [
+   "event_type"
+  ]
+ },
+ "D094": {
+  "event_type": "disturbance_or_assault",
+  "route": "4",
+  "vehicle": "1592",
+  "location": "Granite Avenue and Elm Street",
+  "injuries": "unknown",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D095": {
+  "event_type": "disturbance_or_assault",
+  "route": "50",
+  "vehicle": "1618",
+  "location": "Mill Street and Brighton Avenue",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D096": {
+  "event_type": "operator_request",
+  "route": "7",
+  "vehicle": "1428",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": []
+ },
+ "D097": {
+  "event_type": "mechanical_failure",
+  "route": "71",
+  "vehicle": "1604",
+  "location": "Prescott Avenue and Park Drive",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 40,
+  "uncertain": []
+ },
+ "D098": {
+  "event_type": "blockage_or_detour",
+  "route": "28",
+  "vehicle": "2206",
+  "location": "Park Drive and Water Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 50,
+  "uncertain": []
+ },
+ "D099": {
+  "event_type": "fire_or_smoke",
+  "route": "45",
+  "vehicle": "1311",
+  "location": "Meridian Street and Harbor Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D100": {
+  "event_type": "collision",
+  "route": "12",
+  "vehicle": "1881",
+  "location": "Copley Road and Oak Square",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D101": {
+  "event_type": "blockage_or_detour",
+  "route": "SL3",
+  "vehicle": "2214",
+  "location": "Oak Square",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": []
+ },
+ "D102": {
+  "event_type": "blockage_or_detour",
+  "route": "86",
+  "vehicle": "1379",
+  "location": "Park Drive",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 5,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D103": {
+  "event_type": "passenger_injury",
+  "route": "4",
+  "vehicle": "1710",
+  "location": "Fairmount Road and Elm Street",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D104": {
+  "event_type": "passenger_injury",
+  "route": "SL3",
+  "vehicle": null,
+  "location": "Bay Road",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "vehicle",
+   "route",
+   "injuries"
+  ]
+ },
+ "D105": {
+  "event_type": "mechanical_failure",
+  "route": "31",
+  "vehicle": "2165",
+  "location": "Fairmount Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "event_type"
+  ]
+ },
+ "D106": {
+  "event_type": "blockage_or_detour",
+  "route": "12",
+  "vehicle": "1928",
+  "location": "Brighton Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 5,
+  "uncertain": []
+ },
+ "D107": {
+  "event_type": "mechanical_failure",
+  "route": "50",
+  "vehicle": null,
+  "location": "Prescott Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D108": {
+  "event_type": "collision",
+  "route": "104",
+  "vehicle": "1230",
+  "location": "Brighton Avenue",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "event_type"
+  ]
+ },
+ "D109": {
+  "event_type": "passenger_injury",
+  "route": "SL3",
+  "vehicle": "1143",
+  "location": "Oak Square and Union Street",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D110": {
+  "event_type": "collision",
+  "route": "31",
+  "vehicle": "2220",
+  "location": "Bay Road and Granite Avenue",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D111": {
+  "event_type": "medical_emergency",
+  "route": null,
+  "vehicle": "1429",
+  "location": "Prescott Avenue",
+  "injuries": "unknown",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D112": {
+  "event_type": "operator_request",
+  "route": "23",
+  "vehicle": "1152",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D113": {
+  "event_type": "medical_emergency",
+  "route": "86",
+  "vehicle": "2139",
+  "location": "Park Drive",
+  "injuries": "unknown",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D114": {
+  "event_type": "blockage_or_detour",
+  "route": "22",
+  "vehicle": "2375",
+  "location": "Brighton Avenue and Park Drive",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 20,
+  "uncertain": []
+ },
+ "D115": {
+  "event_type": "blockage_or_detour",
+  "route": "45",
+  "vehicle": "1655",
+  "location": "Granite Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 5,
+  "uncertain": []
+ },
+ "D116": {
+  "event_type": "operator_request",
+  "route": "86",
+  "vehicle": "1775",
+  "location": null,
+  "injuries": "unknown",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D117": {
+  "event_type": "disturbance_or_assault",
+  "route": "86",
+  "vehicle": "1543",
+  "location": "Union Street and Park Drive",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D118": {
+  "event_type": "passenger_injury",
+  "route": "45",
+  "vehicle": null,
+  "location": "Oak Square",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "vehicle",
+   "injuries"
+  ]
+ },
+ "D119": {
+  "event_type": "mechanical_failure",
+  "route": "50",
+  "vehicle": "1260",
+  "location": "Harbor Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D120": {
+  "event_type": "mechanical_failure",
+  "route": "28",
+  "vehicle": "2227",
+  "location": "Brighton Avenue and Oak Square",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D121": {
+  "event_type": "collision",
+  "route": "12",
+  "vehicle": "1655",
+  "location": "Meridian Street",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D122": {
+  "event_type": "collision",
+  "route": "86",
+  "vehicle": "1730",
+  "location": "Mill Street",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D123": {
+  "event_type": "medical_emergency",
+  "route": "71",
+  "vehicle": "2383",
+  "location": "Elm Street",
+  "injuries": "unknown",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D124": {
+  "event_type": "disturbance_or_assault",
+  "route": "28",
+  "vehicle": "1463",
+  "location": "Meridian Street and Linden Avenue",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "route",
+   "location"
+  ]
+ },
+ "D125": {
+  "event_type": "disturbance_or_assault",
+  "route": "66",
+  "vehicle": "1236",
+  "location": null,
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D126": {
+  "event_type": "blockage_or_detour",
+  "route": "86",
+  "vehicle": "1759",
+  "location": "Prescott Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 5,
+  "uncertain": []
+ },
+ "D127": {
+  "event_type": "operator_request",
+  "route": "104",
+  "vehicle": "2133",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": []
+ },
+ "D128": {
+  "event_type": "mechanical_failure",
+  "route": "7",
+  "vehicle": "2181",
+  "location": "Elm Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D129": {
+  "event_type": "collision",
+  "route": "CT2",
+  "vehicle": "1923",
+  "location": "Linden Avenue and Granite Avenue",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D130": {
+  "event_type": "mechanical_failure",
+  "route": "X9",
+  "vehicle": "1615",
+  "location": "Brighton Avenue and Linden Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": [
+   "route",
+   "location"
+  ]
+ },
+ "D131": {
+  "event_type": "operator_request",
+  "route": "SL3",
+  "vehicle": "1672",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D132": {
+  "event_type": "no_event",
+  "route": "CT2",
+  "vehicle": null,
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D133": {
+  "event_type": "passenger_injury",
+  "route": "23",
+  "vehicle": "2358",
+  "location": "Park Drive",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D134": {
+  "event_type": "blockage_or_detour",
+  "route": "CT2",
+  "vehicle": "1982",
+  "location": "Park Drive",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D135": {
+  "event_type": "collision",
+  "route": "7",
+  "vehicle": null,
+  "location": "Brighton Avenue",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D136": {
+  "event_type": "disturbance_or_assault",
+  "route": "50",
+  "vehicle": "1936",
+  "location": "Water Street and Fairmount Road",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D137": {
+  "event_type": "no_event",
+  "route": "15",
+  "vehicle": "1809",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D138": {
+  "event_type": "blockage_or_detour",
+  "route": "SL3",
+  "vehicle": "1893",
+  "location": "Water Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 20,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D139": {
+  "event_type": "disturbance_or_assault",
+  "route": "50",
+  "vehicle": "1125",
+  "location": "Kendall Road",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D140": {
+  "event_type": "disturbance_or_assault",
+  "route": "CT2",
+  "vehicle": "1303",
+  "location": "Elm Street and Bay Road",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D141": {
+  "event_type": "blockage_or_detour",
+  "route": "22",
+  "vehicle": "2060",
+  "location": "Fairmount Road and Prescott Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": []
+ },
+ "D142": {
+  "event_type": "mechanical_failure",
+  "route": "104",
+  "vehicle": "1570",
+  "location": "Mill Street and Harbor Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 15,
+  "uncertain": []
+ },
+ "D143": {
+  "event_type": "mechanical_failure",
+  "route": "12",
+  "vehicle": null,
+  "location": "Prescott Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "vehicle"
+  ]
+ },
+ "D144": {
+  "event_type": "mechanical_failure",
+  "route": "15",
+  "vehicle": null,
+  "location": "Granite Avenue and Brighton Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": []
+ },
+ "D145": {
+  "event_type": "passenger_injury",
+  "route": "50",
+  "vehicle": "1822",
+  "location": "Kendall Road",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D146": {
+  "event_type": "operator_request",
+  "route": "X9",
+  "vehicle": "1417",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "delay_min"
+  ]
+ },
+ "D147": {
+  "event_type": "blockage_or_detour",
+  "route": "86",
+  "vehicle": null,
+  "location": "Union Street and Brighton Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 20,
+  "uncertain": [
+   "vehicle"
+  ]
+ },
+ "D148": {
+  "event_type": "blockage_or_detour",
+  "route": "66",
+  "vehicle": "2101",
+  "location": "Water Street and Copley Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D149": {
+  "event_type": "medical_emergency",
+  "route": "SL3",
+  "vehicle": "1887",
+  "location": "Meridian Street",
+  "injuries": "unknown",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D150": {
+  "event_type": "no_event",
+  "route": "6",
+  "vehicle": "1556",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D151": {
+  "event_type": "passenger_injury",
+  "route": "71",
+  "vehicle": "1332",
+  "location": "Mill Street",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D152": {
+  "event_type": "collision",
+  "route": "7",
+  "vehicle": null,
+  "location": "Water Street",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "vehicle",
+   "route"
+  ]
+ },
+ "D153": {
+  "event_type": "collision",
+  "route": "66",
+  "vehicle": "1166",
+  "location": "Copley Road and Fairmount Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D154": {
+  "event_type": "fire_or_smoke",
+  "route": "28",
+  "vehicle": "2287",
+  "location": "Harbor Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D155": {
+  "event_type": "collision",
+  "route": "104",
+  "vehicle": "1341",
+  "location": "Elm Street and Prescott Avenue",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D156": {
+  "event_type": "operator_request",
+  "route": "15",
+  "vehicle": "1949",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D157": {
+  "event_type": "fire_or_smoke",
+  "route": "28",
+  "vehicle": "2112",
+  "location": "Bay Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D158": {
+  "event_type": "passenger_injury",
+  "route": "23",
+  "vehicle": "1816",
+  "location": "Park Drive",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D159": {
+  "event_type": "passenger_injury",
+  "route": "45",
+  "vehicle": null,
+  "location": "Granite Avenue and Union Street",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "vehicle",
+   "injuries"
+  ]
+ },
+ "D160": {
+  "event_type": "medical_emergency",
+  "route": "104",
+  "vehicle": "2187",
+  "location": "Elm Street",
+  "injuries": "unknown",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "ems",
+   "police"
+  ]
+ },
+ "D161": {
+  "event_type": "collision",
+  "route": "CT2",
+  "vehicle": "2103",
+  "location": "Coffey Road and Tenby Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D162": {
+  "event_type": "collision",
+  "route": "15",
+  "vehicle": "1434",
+  "location": "Water Street and Union Street",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D163": {
+  "event_type": "passenger_injury",
+  "route": "15",
+  "vehicle": "1610",
+  "location": "Meridian Street and Harbor Street",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D164": {
+  "event_type": "mechanical_failure",
+  "route": "X9",
+  "vehicle": "1411",
+  "location": "Hawks Drive and Fairmount Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 25,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D165": {
+  "event_type": "no_event",
+  "route": null,
+  "vehicle": "1578",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D166": {
+  "event_type": "collision",
+  "route": "71",
+  "vehicle": "1575",
+  "location": "Fairmount Road and Brighton Avenue",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D167": {
+  "event_type": "mechanical_failure",
+  "route": "22",
+  "vehicle": "1225",
+  "location": "Fairmount Road and Bay Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D168": {
+  "event_type": "no_event",
+  "route": "28",
+  "vehicle": "1308",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D169": {
+  "event_type": "no_event",
+  "route": "50",
+  "vehicle": "1624",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D170": {
+  "event_type": "medical_emergency",
+  "route": "66",
+  "vehicle": "1447",
+  "location": "Fairmount Road and Park Drive",
+  "injuries": "unknown",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "ems"
+  ]
+ },
+ "D171": {
+  "event_type": "no_event",
+  "route": "X9",
+  "vehicle": "2287",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D172": {
+  "event_type": "blockage_or_detour",
+  "route": "31",
+  "vehicle": "1810",
+  "location": "Park Drive and Harbor Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": []
+ },
+ "D173": {
+  "event_type": "passenger_injury",
+  "route": "22",
+  "vehicle": "1533",
+  "location": "Brighton Avenue",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D174": {
+  "event_type": "mechanical_failure",
+  "route": "23",
+  "vehicle": "1736",
+  "location": "Kendall Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": []
+ },
+ "D175": {
+  "event_type": "disturbance_or_assault",
+  "route": "71",
+  "vehicle": "1830",
+  "location": "Fairmount Road and Elm Street",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D176": {
+  "event_type": "no_event",
+  "route": "86",
+  "vehicle": "1687",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D177": {
+  "event_type": "operator_request",
+  "route": "28",
+  "vehicle": "1427",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D178": {
+  "event_type": "blockage_or_detour",
+  "route": "31",
+  "vehicle": "2029",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 5,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D179": {
+  "event_type": "collision",
+  "route": "45",
+  "vehicle": "2179",
+  "location": "Elm Street",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "route",
+   "injuries"
+  ]
+ },
+ "D180": {
+  "event_type": "no_event",
+  "route": "50",
+  "vehicle": "2090",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D181": {
+  "event_type": "no_event",
+  "route": "86",
+  "vehicle": "2212",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D182": {
+  "event_type": "medical_emergency",
+  "route": "SL3",
+  "vehicle": "2353",
+  "location": "Fairmount Road and Kendall Road",
+  "injuries": "unknown",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D183": {
+  "event_type": "disturbance_or_assault",
+  "route": "SL3",
+  "vehicle": "1613",
+  "location": "Copley Road",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D184": {
+  "event_type": "mechanical_failure",
+  "route": "31",
+  "vehicle": "2373",
+  "location": "Prescott Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D185": {
+  "event_type": "mechanical_failure",
+  "route": null,
+  "vehicle": "1810",
+  "location": "Bay Road and Brighton Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D186": {
+  "event_type": "mechanical_failure",
+  "route": "7",
+  "vehicle": "1284",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D187": {
+  "event_type": "operator_request",
+  "route": "7",
+  "vehicle": "1621",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": []
+ },
+ "D188": {
+  "event_type": "collision",
+  "route": "28",
+  "vehicle": null,
+  "location": "Union Street and Copley Road",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "vehicle"
+  ]
+ },
+ "D189": {
+  "event_type": "collision",
+  "route": "SL3",
+  "vehicle": "2350",
+  "location": "Park Drive and Elm Street",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D190": {
+  "event_type": "blockage_or_detour",
+  "route": "22",
+  "vehicle": "1219",
+  "location": "Granite Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 10,
+  "uncertain": []
+ },
+ "D191": {
+  "event_type": "medical_emergency",
+  "route": null,
+  "vehicle": null,
+  "location": "Kendall Road and Mill Street",
+  "injuries": "unknown",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D192": {
+  "event_type": "fire_or_smoke",
+  "route": "66",
+  "vehicle": "1772",
+  "location": "Linden Avenue and Elm Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D193": {
+  "event_type": "no_event",
+  "route": "12",
+  "vehicle": "1172",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D194": {
+  "event_type": "disturbance_or_assault",
+  "route": "86",
+  "vehicle": "1243",
+  "location": "Copley Road",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D195": {
+  "event_type": "no_event",
+  "route": "15",
+  "vehicle": "1979",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D196": {
+  "event_type": "collision",
+  "route": "7",
+  "vehicle": "2359",
+  "location": "Oak Square",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D197": {
+  "event_type": "mechanical_failure",
+  "route": "SL3",
+  "vehicle": "1496",
+  "location": "Brighton Avenue and Elm Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D198": {
+  "event_type": "collision",
+  "route": "31",
+  "vehicle": "1925",
+  "location": "Kendall Road",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D199": {
+  "event_type": "medical_emergency",
+  "route": null,
+  "vehicle": null,
+  "location": "Kendall Road",
+  "injuries": "unknown",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D200": {
+  "event_type": "disturbance_or_assault",
+  "route": "86",
+  "vehicle": "1492",
+  "location": "Brighton Avenue and Harbor Street",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "police"
+  ]
+ },
+ "D201": {
+  "event_type": "blockage_or_detour",
+  "route": "66",
+  "vehicle": "1532",
+  "location": "Harbor Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 20,
+  "uncertain": []
+ },
+ "D202": {
+  "event_type": "blockage_or_detour",
+  "route": "12",
+  "vehicle": "1564",
+  "location": "Union Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D203": {
+  "event_type": "operator_request",
+  "route": null,
+  "vehicle": "1952",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D204": {
+  "event_type": "no_event",
+  "route": "104",
+  "vehicle": "1222",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D205": {
+  "event_type": "fire_or_smoke",
+  "route": "SL3",
+  "vehicle": "1615",
+  "location": "Brighton Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D206": {
+  "event_type": "medical_emergency",
+  "route": "45",
+  "vehicle": "2261",
+  "location": null,
+  "injuries": "unknown",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "location",
+   "ems",
+   "injuries"
+  ]
+ },
+ "D207": {
+  "event_type": "fire_or_smoke",
+  "route": "X9",
+  "vehicle": "1241",
+  "location": "Elm Street and Union Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D208": {
+  "event_type": "blockage_or_detour",
+  "route": "28",
+  "vehicle": null,
+  "location": "Brighton Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 15,
+  "uncertain": []
+ },
+ "D209": {
+  "event_type": "medical_emergency",
+  "route": "28",
+  "vehicle": "1464",
+  "location": "Harbor Street and Linden Avenue",
+  "injuries": "unknown",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D210": {
+  "event_type": "blockage_or_detour",
+  "route": "66",
+  "vehicle": "1532",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 20,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D211": {
+  "event_type": "blockage_or_detour",
+  "route": "X9",
+  "vehicle": null,
+  "location": "Kendall Road and Brighton Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 20,
+  "uncertain": []
+ },
+ "D212": {
+  "event_type": "mechanical_failure",
+  "route": null,
+  "vehicle": "2068",
+  "location": "Meridian Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 40,
+  "uncertain": [
+   "route",
+   "delay_min"
+  ]
+ },
+ "D213": {
+  "event_type": "disturbance_or_assault",
+  "route": "66",
+  "vehicle": null,
+  "location": "Meridian Street",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D214": {
+  "event_type": "medical_emergency",
+  "route": "22",
+  "vehicle": "1760",
+  "location": "Linden Avenue",
+  "injuries": "unknown",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D215": {
+  "event_type": "operator_request",
+  "route": "4",
+  "vehicle": "1845",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D216": {
+  "event_type": "disturbance_or_assault",
+  "route": "117",
+  "vehicle": "2124",
+  "location": "Kendall Road",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D217": {
+  "event_type": "disturbance_or_assault",
+  "route": "50",
+  "vehicle": "1902",
+  "location": "Linden Avenue and Copley Road",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D218": {
+  "event_type": "disturbance_or_assault",
+  "route": "12",
+  "vehicle": "1913",
+  "location": "Kendall Road and Elm Street",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D219": {
+  "event_type": "mechanical_failure",
+  "route": "12",
+  "vehicle": "2189",
+  "location": "Mill Street and Harbor Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D220": {
+  "event_type": "passenger_injury",
+  "route": null,
+  "vehicle": "2122",
+  "location": "Water Street",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "route",
+   "injuries"
+  ]
+ },
+ "D221": {
+  "event_type": "collision",
+  "route": "66",
+  "vehicle": "1463",
+  "location": "Low Street and Coffley Road",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D222": {
+  "event_type": "collision",
+  "route": "23",
+  "vehicle": "2069",
+  "location": "Copley Road",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D223": {
+  "event_type": "mechanical_failure",
+  "route": null,
+  "vehicle": "1616",
+  "location": "Park Drive and Meridian Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "route"
+  ]
+ },
+ "D224": {
+  "event_type": "mechanical_failure",
+  "route": "50",
+  "vehicle": "1345",
+  "location": "Park Drive",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D225": {
+  "event_type": "blockage_or_detour",
+  "route": "CT2",
+  "vehicle": "1775",
+  "location": "Park Drive and Fairmount Road",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 20,
+  "uncertain": []
+ },
+ "D226": {
+  "event_type": "blockage_or_detour",
+  "route": "CT2",
+  "vehicle": "1116",
+  "location": "Oak Square",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 15,
+  "uncertain": []
+ },
+ "D227": {
+  "event_type": "collision",
+  "route": "23",
+  "vehicle": "2359",
+  "location": "Linden Avenue and Elm Street",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D228": {
+  "event_type": "collision",
+  "route": "15",
+  "vehicle": "1570",
+  "location": "Union Street and Fairmount Road",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D229": {
+  "event_type": "no_event",
+  "route": "104",
+  "vehicle": "1406",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D230": {
+  "event_type": "disturbance_or_assault",
+  "route": "4",
+  "vehicle": "1965",
+  "location": "Park Drive",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D231": {
+  "event_type": "operator_request",
+  "route": "50",
+  "vehicle": "1699",
+  "location": null,
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D232": {
+  "event_type": "passenger_injury",
+  "route": "15",
+  "vehicle": "1950",
+  "location": "Meridian Street",
+  "injuries": "yes",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "location",
+   "injuries"
+  ]
+ },
+ "D233": {
+  "event_type": "disturbance_or_assault",
+  "route": "28",
+  "vehicle": "1761",
+  "location": "Park Drive",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D234": {
+  "event_type": "medical_emergency",
+  "route": "28",
+  "vehicle": "1878",
+  "location": "Copley Road and Meridian Street",
+  "injuries": "unknown",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "location",
+   "ems",
+   "police"
+  ]
+ },
+ "D235": {
+  "event_type": "medical_emergency",
+  "route": "SL3",
+  "vehicle": "1464",
+  "location": "Elm Street",
+  "injuries": "unknown",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": []
+ },
+ "D236": {
+  "event_type": "blockage_or_detour",
+  "route": "CT2",
+  "vehicle": "2367",
+  "location": "Oak Square and Elm Street",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": 20,
+  "uncertain": []
+ },
+ "D237": {
+  "event_type": "disturbance_or_assault",
+  "route": "71",
+  "vehicle": "1219",
+  "location": "Meridian Street and Linden Avenue",
+  "injuries": "no",
+  "police": "yes",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "injuries"
+  ]
+ },
+ "D238": {
+  "event_type": "collision",
+  "route": "15",
+  "vehicle": "1161",
+  "location": "Prescott Avenue and Granite Avenue",
+  "injuries": "yes",
+  "police": "yes",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D239": {
+  "event_type": "fire_or_smoke",
+  "route": "71",
+  "vehicle": "1972",
+  "location": "Kendall Road and Granite Avenue",
+  "injuries": "no",
+  "police": "no",
+  "ems": "no",
+  "delay_min": null,
+  "uncertain": [
+   "location"
+  ]
+ },
+ "D240": {
+  "event_type": "medical_emergency",
+  "route": null,
+  "vehicle": "2331",
+  "location": "Prescott Avenue",
+  "injuries": "unknown",
+  "police": "no",
+  "ems": "yes",
+  "delay_min": null,
+  "uncertain": [
+   "route",
+   "ems"
+  ]
+ }
+}

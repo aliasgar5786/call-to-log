@@ -1,0 +1,53 @@
+# Bayline Transit place list (fictional). A real control center has this from its GIS / stop list.
+# Real places
+Ashgrove Street
+Bayline Central Terminal
+Corbel Avenue
+Crestmoor Station
+Danforth Road
+Fenwick Street
+Harrow Street
+Holloway Market
+Juniper Street
+Kettering Avenue
+Larkspur Street
+Marlowe Road
+Ostrander Avenue
+Pellham Road
+Quill Street
+Rook Street
+Saltmarsh Plaza
+Tansy Boulevard
+Wicklow Street
+Harbor Street
+Linden Avenue
+Fairmount Road
+Mill Street
+Oak Square
+Prescott Avenue
+Water Street
+Kendall Road
+Brighton Avenue
+Union Street
+Copley Road
+Meridian Street
+Park Drive
+Granite Avenue
+Elm Street
+Bay Road
+# Look-alike names that also exist, so snapping can go wrong the way it would in a real city
+Tandy Street
+Corbin Avenue
+Marlow Lane
+Harlow Street
+Wickham Street
+Danvers Road
+Larkin Street
+Quincy Avenue
+Crestview Road
+Rookwood Drive
+Fenwood Road
+Ashford Street
+Pelton Road
+Saltash Way
+Ostrom Avenue

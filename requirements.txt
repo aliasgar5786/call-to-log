@@ -1,0 +1,8 @@
+numpy
+scipy
+soundfile
+pyyaml
+pytest
+# speech steps (not needed for tests or scoring)
+faster-whisper
+piper-tts
